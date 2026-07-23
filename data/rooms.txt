@@ -1,0 +1,8 @@
+101,STANDARD,100.0,true,"1 King Bed, Free WiFi, AC, TV"
+102,STANDARD,100.0,true,"1 King Bed, Free WiFi, AC, TV"
+103,STANDARD,105.0,true,"2 Twin Beds, Free WiFi, AC, TV"
+201,DELUXE,180.0,true,"Ocean View, Balcony, Mini Bar, WiFi, AC"
+202,DELUXE,180.0,true,"City View, Balcony, Mini Bar, WiFi, AC"
+301,SUITE,320.0,true,"Living Room, Jacuzzi, Ocean View, Mini Bar, Breakfast Included"
+302,SUITE,350.0,true,"Executive Lounge Access, Jacuzzi, Ocean View, King Bed"
+401,PENTHOUSE,600.0,true,"Private Pool, Rooftop View, Butler Service, Luxury Amenities"
